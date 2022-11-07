@@ -13,6 +13,7 @@
 - `master` : 설명
 - `develope` : 설명
 - `feature` : 설명
+- `hotfix` ?
 
 # 2. Commit 메시지
 

@@ -1,1 +1,1 @@
-Welcome to the android06-mogle wiki!
+모글 - 한 순간을 담을 모먼트 글로브

@@ -1,14 +1,16 @@
-**01 소개**
+## 소개
 
 모글 - 한 순간을 담을 모먼트 글로브
 
----
 
-**02 컨벤션**
 
-> #### [🌲 깃 컨벤션][Git Convention]
-> #### [👨‍💻 코드 컨벤션][Code Convention]
-> #### [🤝 팀 그라운드 룰][Team Ground Rule]
+## 컨벤션
+
+> **[🌲 깃 컨벤션][Git Convention]**
+>
+> **[👨‍💻 코드 컨벤션][Code Convention]**
+>
+> **[🤝 팀 그라운드 룰][Team Ground Rule]**
 
 
 

@@ -2,9 +2,9 @@
 모글 - 한 순간을 담을 모먼트 글로브
 
 # 컨벤션
-> #### 1. [🌲 깃 컨벤션][Git Convention]
-> #### 2. [👨‍💻 코드 컨벤션][Code Convention]
-> #### 3. [🤝 팀 그라운드 룰][Team Ground Rule]
+> #### [🌲 깃 컨벤션][Git Convention]
+> #### [👨‍💻 코드 컨벤션][Code Convention]
+> #### [🤝 팀 그라운드 룰][Team Ground Rule]
 
 
 

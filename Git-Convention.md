@@ -37,11 +37,12 @@
 - 가능하면 명사형을 사용합니다.
 
 ```
-`feature/blog-search`
+feature/blog-search
 ```
 
 - `feature`의 경우 `ui`와 `data`를 항상 나눕니다.
 
 ```
-`feature/ui/blog-search`
+feature/ui/blog-search
+feature/data/blog-search
 ```

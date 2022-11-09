@@ -13,7 +13,7 @@
 - `main` : 메인 브랜치
 - `develop` : 전체적인 개발이 진행되고 있는 브랜치
 - `feature` : 각 기능을 만들고 있는 브랜치
-- `fix` : 버그 해결을 위한 브랜치 (`develop`에 PR)
+- `bugfix` : 버그 해결을 위한 브랜치 (`develop`에 PR)
 - `hotfix` : 급하게 해결해야 하는 버그 해결을 위한 브랜치 (`main`에 PR)
 
 # 2. Commit 메시지

@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1>Kotlin</h1>
+<!--StartFragment--><h1>1. Kotlin</h1>
 <h3>패키지</h3>
 <ul>
 <li>패키지명은 항상 소문자</li>
@@ -36,7 +36,7 @@
 </ul>
 <pre><code class="language-kotlin">fun bindIsGone(view: View, isGone: Boolean)
 </code></pre>
-<h1>Resource</h1>
+<h1>2. Resource</h1>
 <h2>Layout</h2>
 <ul>
 <li><code>&lt;WHAT&gt;_&lt;WHERE&gt;</code></li>
@@ -65,7 +65,7 @@ layout_ | <include/> 로 재사용되는 공통의 layout
 </ul>
 </li>
 </ul>
-<h1>Class</h1>
+<h1>3. Class</h1>
 <h3>UseCase</h3>
 <ul>
 <li>List를 가져오는 경우 UseCase의 이름은 <code>GetXXXListUseCase</code> 로 정의

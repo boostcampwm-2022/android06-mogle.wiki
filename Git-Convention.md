@@ -32,5 +32,7 @@
 
 # 3. Branch 네이밍
 
-1. 모든 브랜치는 영문 소문자를 사용합니다.
-2. `feature/abc-abc-abc-abc`와 같이 띄워쓰기는 `-`를 사용하여 구분합니다.
+- 모든 브랜치는 영문 소문자를 사용합니다.
+- `feature/abc-abc-abc-abc`와 같이 띄워쓰기는 `-`를 사용하여 구분합니다.
+- 가능하면 명사형을 사용합니다.
+  - ex) `feature/blog-search`

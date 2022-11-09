@@ -8,7 +8,7 @@
 
 <img src="https://user-images.githubusercontent.com/72081383/200349614-7a6ee108-e87b-4c23-829c-fa42d2d4d87c.png" width="30%" height="30%">
 
-다만 아래 브랜치만 사용합니다.
+다만, 아래 브랜치만 사용합니다.
 
 - `main` : 메인 브랜치
 - `develop` : 전체적인 개발이 진행되고 있는 브랜치

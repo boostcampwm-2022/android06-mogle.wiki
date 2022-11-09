@@ -2,9 +2,11 @@
 모글 - 한 순간을 담을 모먼트 글로브
 
 # 컨벤션
-#### 1. [🌲 깃 컨벤션][Git Convention]
-#### 2. [👨‍💻 코드 컨벤션][Code Convention]
-#### 3. [🤝 팀 그라운드 룰][Team Ground Rule]
+> #### 1. [🌲 깃 컨벤션][Git Convention]
+> #### 2. [👨‍💻 코드 컨벤션][Code Convention]
+> #### 3. [🤝 팀 그라운드 룰][Team Ground Rule]
+
+
 
 [Git Convention]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%F0%9F%8C%B2-%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98
 [Code Convention]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98

@@ -6,8 +6,9 @@
 |:------:|:------:|:------:|:------:|
 |K007|K029|K044|K057|
 
-## 노션 (아키텍처 구조 컨벤션, 와이어 프레임 등)
-![9034580_notion_logo_icon (1)](https://user-images.githubusercontent.com/54761791/201304264-bd8c1813-3fd6-4d4b-b67a-2ddde3f828cd.png) : https://scientific-petunia-d2d.notion.site/iOS-74a4b59130884d1d822c79b45a555344
+## 노션
+![9034580_notion_logo_icon (1)](https://user-images.githubusercontent.com/54761791/201304264-bd8c1813-3fd6-4d4b-b67a-2ddde3f828cd.png) : [노션](https://scientific-petunia-d2d.notion.site/iOS-74a4b59130884d1d822c79b45a555344)
+- 아키텍처 구조 컨벤션, 와이어 프레임 등
 
 ## 컨벤션
 

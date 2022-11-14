@@ -17,6 +17,9 @@
 >
 > **[🤝 팀 그라운드 룰][Team Ground Rule]**
 
+## 주간 스프린트
+> **[👟 주간 스프린트][Sprint]**
+
 ## 회고
 > **[🔙 회고][Team Retrospective]**
 
@@ -27,4 +30,4 @@
 [Code Convention]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98
 [Team Ground Rule]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%F0%9F%A4%9D-%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0
 [Team Retrospective]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%F0%9F%94%99-%ED%9A%8C%EA%B3%A0
-
+[Sprint]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%F0%9F%91%9F-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8

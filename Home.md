@@ -1,10 +1,10 @@
-## 팀 소개
-
+# 📚 모글 위키
 모글 - 한 순간을 담을 모먼트 글로브
 
 |[김범규](https://github.com/BBongKim)|[유재민](https://github.com/jaemin-Yoo)|[장희직](https://github.com/jhg3410)|[최지환](https://github.com/Choe-Ji-Hwan)|
 |:------:|:------:|:------:|:------:|
 |K007|K029|K044|K057|
+
 
 ## 노션
 [![9034580_notion_logo_icon (1)](https://user-images.githubusercontent.com/54761791/201304264-bd8c1813-3fd6-4d4b-b67a-2ddde3f828cd.png)](https://scientific-petunia-d2d.notion.site/iOS-74a4b59130884d1d822c79b45a555344)

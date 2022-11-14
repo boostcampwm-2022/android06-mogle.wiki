@@ -1,4 +1,4 @@
-## 소개
+## 팀 소개
 
 모글 - 한 순간을 담을 모먼트 글로브
 
@@ -18,8 +18,14 @@
 >
 > **[🤝 팀 그라운드 룰][Team Ground Rule]**
 
+## 회고
+> **[🔙 회고][Team Retrospective]**
+
+
 
 
 [Git Convention]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%F0%9F%8C%B2-%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98
 [Code Convention]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98
 [Team Ground Rule]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%F0%9F%A4%9D-%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0
+[Team Retrospective]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%F0%9F%94%99-%ED%9A%8C%EA%B3%A0
+

@@ -26,6 +26,9 @@
 ## 회고
 > **[🔙 회고][Team Retrospective]**
 
+## 이슈 공유
+> **[⚠️ 이슈 공유][Issue Sharing]**
+
 
 
 
@@ -35,3 +38,4 @@
 [Team Retrospective]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%F0%9F%94%99-%ED%9A%8C%EA%B3%A0
 [Sprint]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%F0%9F%91%9F-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8
 [Daily Scrum]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%E2%8F%B0-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC
+[Issue Sharing]: https://github.com/boostcampwm-2022/android06-mogle/wiki/%E2%9A%A0%EF%B8%8F-%EC%9D%B4%EC%8A%88-%EA%B3%B5%EC%9C%A0

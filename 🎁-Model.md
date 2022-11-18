@@ -26,7 +26,7 @@ data class LocationModel(
 - Picture
 ``` kotlin
 data class PictureModel(
-    val bitmap: ByteArray
+    val bitmap: Bitmap
 )
 
 ```

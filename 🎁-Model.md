@@ -4,16 +4,29 @@
 
 ## UI
 
-- MomentModel
+- Moment
 ``` kotlin
 data class MomentModel(
-    val id: Int,
+    val location: Location,
+    val date: String,
+    val content: String,
+)
+```
+
+- Location
+``` kotlin
+data class LocationModel(
     val mainAddress: String,
     val detailAddress: String,
-    val thumbnailBitmap: Bitmap?,
-    val bitmapImages: List<Bitmap>?,
-    val content: String,
-    val globes: List<String>,
-    val date: String
+    val latitude: Double,
+    val longitude: Double,
 )
+```
+
+- Picture
+``` kotlin
+data class PictureModel(
+    val bitmap: ByteArray
+)
+
 ```

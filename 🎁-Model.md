@@ -3,7 +3,7 @@
 ```kotlin
 data class MomentEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0L,
-    @Embedded val location: LocationEntity,
+    @Embedded val Place: PlaceEntity,
     @ColumnInfo(name = "thumbnail_id") val thumbnailId: Long,
     @ColumnInfo(name = "content") val content: String,
     @ColumnInfo(name = "date") val date: String,
@@ -12,7 +12,7 @@ data class MomentEntity(
 
 - Location
 ```kotlin
-data class LocationEntity(
+data class PlaceEntity(
     val mainAddress: String,
     val detailAddress: String,
     val latitude: Double,
@@ -33,7 +33,7 @@ data class PictureEntity(
 ``` kotlin
 data class Moment(
     val id: Long,
-    val location: Location
+    val place: Place
     val images: List<Picture>?,
     val content: String,
     val globes: List<Globe>,
@@ -41,9 +41,9 @@ data class Moment(
 )
 ```
 
-- Location
+- Place
 ```kotlin
-data class Location(
+data class Place(
     val mainAddress: String,
     val detailAddress: String,
     val latitude: Double,
@@ -71,7 +71,7 @@ data class Globe(
 - Moment
 ``` kotlin
 data class MomentModel(
-    val location: Location,
+    val place: Place,
     val date: String,
     val content: String,
 )
@@ -79,7 +79,7 @@ data class MomentModel(
 
 - Location
 ``` kotlin
-data class LocationModel(
+data class PlaceModel(
     val mainAddress: String,
     val detailAddress: String,
     val latitude: Double,

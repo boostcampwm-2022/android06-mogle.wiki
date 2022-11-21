@@ -31,13 +31,12 @@ data class PictureEntity(
 ## Domain
 - Moment
 ``` kotlin
-data class MomentModel(
+data class Moment(
     val id: Long,
-    val mainAddress: String,
-    val detailAddress: String,
-    val images: List<ByteArray>?,  // 현재는 ByteArray형인데, Picture 형으로 변경해야 될 듯 합니다.
+    val location: Location
+    val images: List<Picture>?,
     val content: String,
-    val globes: List<String>,
+    val globes: List<Globe>,
     val date: String
 )
 ```
@@ -56,6 +55,14 @@ data class Location(
 ```kotlin
 data class Picture(
     val bitmap: ByteArray
+)
+```
+
+- Globe
+```kotlin
+data class Globe(
+    val id: Long
+    val name: String
 )
 ```
 

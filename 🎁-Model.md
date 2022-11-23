@@ -10,7 +10,7 @@ data class MomentEntity(
 )
 ```
 
-- Location
+- Place
 ```kotlin
 data class PlaceEntity(
     val mainAddress: String,
@@ -28,13 +28,21 @@ data class PictureEntity(
 )
 ```
 
+- Location
+```kotlin
+data class LocationEntity(
+    val latitude: Double,
+    val longitude: Double,
+)
+```
+
 ## Domain
 - Moment
 ``` kotlin
 data class Moment(
     val id: Long,
     val place: Place
-    val images: List<Picture>?,
+    val images: List<Picture>,
     val content: String,
     val globes: List<Globe>,
     val date: String
@@ -46,8 +54,15 @@ data class Moment(
 data class Place(
     val mainAddress: String,
     val detailAddress: String,
+    val location: Location
+)
+```
+
+- Location
+```kotlin
+data class Location(
     val latitude: Double,
-    val longitude: Double
+    val longitude: Double,
 )
 ```
 
@@ -77,11 +92,18 @@ data class MomentModel(
 )
 ```
 
-- Location
+- Place
 ``` kotlin
 data class PlaceModel(
     val mainAddress: String,
     val detailAddress: String,
+    val location: LocatinoModel,
+)
+```
+
+- Location
+```kotlin
+data class LocationModel(
     val latitude: Double,
     val longitude: Double,
 )

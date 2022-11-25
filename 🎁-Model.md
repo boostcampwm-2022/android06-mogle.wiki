@@ -1,12 +1,15 @@
 ## Data
+
+<img src="https://user-images.githubusercontent.com/54761791/203890758-6043f56e-052f-4767-9073-fbc509967fd7.png" width="750" height="500"/>
+
 - Moment
 ```kotlin
 data class MomentEntity(
-    @PrimaryKey(autoGenerate = true) val id: Long = 0L,
-    @Embedded val Place: PlaceEntity,
-    @ColumnInfo(name = "thumbnail_id") val thumbnailId: Long,
+    @PrimaryKey(autoGenerate = true) @ColumnInfo(name = "moment_id") val id: Long = 0L,
+    @Embedded val place: PlaceEntity,
+    @ColumnInfo(name = "thumbnail_id", index = true) val thumbnailId: Long?,
     @ColumnInfo(name = "content") val content: String,
-    @ColumnInfo(name = "date") val date: String,
+    @ColumnInfo(name = "date") val date: Long,
 )
 ```
 
@@ -20,11 +23,19 @@ data class PlaceEntity(
 )
 ```
 
+- Location
+```kotlin
+data class LocationEntity(
+    val latitude: Double,
+    val longitude: Double,
+)
+```
+
 - Picture
 ```kotlin
 data class PictureEntity(
-    @PrimaryKey(autoGenerate = true) val id: Long = 0L,
-    @ColumnInfo(name = "bitmap") val bitmap: ByteArray,
+    @PrimaryKey(autoGenerate = true) @ColumnInfo(name = "picture_id") val id: Long = 0L,
+    @ColumnInfo(name = "fileName") val fileName: String,
 )
 ```
 
@@ -36,16 +47,24 @@ data class LocationEntity(
 )
 ```
 
+- Globe
+```kotlin
+data class GlobeEntity(
+    @PrimaryKey(autoGenerate = true) @ColumnInfo(name = "globe_id") val id: Long = 0L,
+    @ColumnInfo(name = "name") val name: String,
+)
+```
+
 ## Domain
 - Moment
 ``` kotlin
 data class Moment(
     val id: Long,
-    val place: Place
-    val images: List<Picture>,
+    val place: Place,
+    val pictures: List<Picture>,
     val content: String,
     val globes: List<Globe>,
-    val date: String
+    val date: Long,
 )
 ```
 
@@ -76,8 +95,7 @@ data class Picture(
 - Globe
 ```kotlin
 data class Globe(
-    val id: Long
-    val name: String
+    val name: String,
 )
 ```
 
@@ -86,10 +104,13 @@ data class Globe(
 - Moment
 ``` kotlin
 data class MomentModel(
-    val place: Place,
-    val date: String,
+    val id: Long = 0,
+    val place: PlaceModel,
+    val pictures: List<PictureModel>,
     val content: String,
-)
+    val globes: List<GlobeModel>,
+    val date: Long,
+): Serializable
 ```
 
 - Place
@@ -97,8 +118,8 @@ data class MomentModel(
 data class PlaceModel(
     val mainAddress: String,
     val detailAddress: String,
-    val location: LocatinoModel,
-)
+    val location: LocationModel
+) : Parcelable
 ```
 
 - Location
@@ -106,13 +127,19 @@ data class PlaceModel(
 data class LocationModel(
     val latitude: Double,
     val longitude: Double,
-)
+) : Parcelable
 ```
 
 - Picture
-``` kotlin
+```kotlin
 data class PictureModel(
     val bitmap: Bitmap
 )
+```
 
+- Globe
+```kotlin
+data class GlobeModel(
+    val name: String,
+)
 ```

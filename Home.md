@@ -3,7 +3,7 @@
 </p>
 
 # 📚 모글 위키
-모글 - 한 순간을 담을 모먼트 글로브
+
 
 |[김범규](https://github.com/BBongKim)|[유재민](https://github.com/jaemin-Yoo)|[장희직](https://github.com/jhg3410)|[최지환](https://github.com/Choe-Ji-Hwan)|
 |:------:|:------:|:------:|:------:|

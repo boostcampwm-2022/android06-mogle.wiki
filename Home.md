@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://user-images.githubusercontent.com/72081383/204867655-8cd43217-926d-4ad3-aa20-322968086019.png" />
+</p>
+
 # 📚 모글 위키
 모글 - 한 순간을 담을 모먼트 글로브
 

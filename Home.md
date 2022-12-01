@@ -2,13 +2,7 @@
 <img src="https://user-images.githubusercontent.com/72081383/204867655-8cd43217-926d-4ad3-aa20-322968086019.png" />
 </p>
 
-```diff
-+ 안녕하세요 +
-- 저희는 -
-@@ 모글팀입니다! @@
-```
-
-$\color{red}{자고 일어났더니 내가 IOS 개발자?!}$
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm-2022%2Fandroid06-mogle&count_bg=%2352D3D3&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
 
 
 # 📚 모글 위키

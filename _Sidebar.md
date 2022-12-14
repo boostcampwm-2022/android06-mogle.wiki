@@ -33,6 +33,15 @@
 - [날씨에 따라 테마 변경하기](https://scientific-petunia-d2d.notion.site/777ff414c0a044f3aaef72dfab6418a6)
 
 
+## 👟 주간 스프린트
+
+- [↩️ week2](https://scientific-petunia-d2d.notion.site/c0716abda4054a3bb4fda7e7da7535a2)
+- [↩️ week3](https://scientific-petunia-d2d.notion.site/df2677d196654362915821bb3da06063)
+- [↩️ week4](https://scientific-petunia-d2d.notion.site/f7f893f9f7d64352a18a51e4268321b5)
+- [↩️ week5](https://scientific-petunia-d2d.notion.site/8599527b61504d50a856add36ce45aed)
+- [↩️ week6](https://scientific-petunia-d2d.notion.site/abcf18500c7148a3b7087174fbd3bcee)
+
+
 ## ⏰ 데일리 스크럼
 
 <details>

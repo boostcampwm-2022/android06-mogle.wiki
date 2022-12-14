@@ -24,17 +24,8 @@
 >
 > **[🤝 팀 그라운드 룰][Team Ground Rule]**
 
-## 주간 스프린트
-> **[👟 주간 스프린트][Sprint]**
-
-## 데일리 스크럼
-> **[⏰ 데일리 스크럼][Daily Scrum]**
-
 ## 회고
 > **[🔙 회고][Team Retrospective]**
-
-## 이슈 공유
-> **[⚠️ 이슈 공유][Issue Sharing]**
 
 
 

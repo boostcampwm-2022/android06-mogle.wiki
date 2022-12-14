@@ -4,7 +4,7 @@
 ## ⏰ 데일리 스크럼
 
 <details>
-<summary>week 2</summary>
+<summary>📂 week2</summary>
 <div markdown="1">
 
 - [Day02](https://scientific-petunia-d2d.notion.site/Day02-6c36c17158f5422b972c20a03f288b0a)
@@ -15,7 +15,7 @@
 </details>
 
 <details>
-<summary>week 3</summary>
+<summary>📂 week3</summary>
 <div markdown="1">
 
 - [Day02](https://scientific-petunia-d2d.notion.site/Day02-075e9548117a4ff389b1936bdee66942)
@@ -26,8 +26,9 @@
 </div>
 </details>
 
+
 <details>
-<summary>week 4</summary>
+<summary>📂 week4</summary>
 <div markdown="1">
 
 - [Day01](https://scientific-petunia-d2d.notion.site/Day01-c79a9f5f135142778afcfac81f598a43)
@@ -40,7 +41,7 @@
 </details>
 
 <details>
-<summary>week 5</summary>
+<summary>📂 week5</summary>
 <div markdown="1">
 
 - [Day02](https://scientific-petunia-d2d.notion.site/Day02-55828817f4064fb39f636cc5f5a73ff9)
@@ -52,7 +53,7 @@
 </details>
 
 <details>
-<summary>week 6</summary>
+<summary>📂 week6</summary>
 <div markdown="1">
 
 - [Day01](https://scientific-petunia-d2d.notion.site/Day01-46ca10ebe7024a549073a6319c243fa2)

@@ -25,3 +25,41 @@
 
 </div>
 </details>
+
+<details>
+<summary>week 4</summary>
+<div markdown="1">
+
+- [Day01](https://scientific-petunia-d2d.notion.site/Day01-c79a9f5f135142778afcfac81f598a43)
+- [Day02](https://scientific-petunia-d2d.notion.site/Day02-ea552c72e95e44d1a2492d8b4125b299)
+- [Day03](https://scientific-petunia-d2d.notion.site/Day03-efb1e93b4f314fa8b71349a5896407ee)
+- [Day04](https://scientific-petunia-d2d.notion.site/Day04-a82cb2f531ae45068779c380213746c1)
+
+
+</div>
+</details>
+
+<details>
+
+<summary>week 5</summary>
+<div markdown="1">
+
+- [Day02](https://scientific-petunia-d2d.notion.site/Day02-55828817f4064fb39f636cc5f5a73ff9)
+- [Day03](https://scientific-petunia-d2d.notion.site/Day03-34c922f4aa4a42269493a29be324600d)
+- [Day04](https://scientific-petunia-d2d.notion.site/Day04-f87685b1da5b498c99b923640168e6d7)
+
+
+</div>
+</details>
+
+
+<summary>week 5</summary>
+<div markdown="1">
+
+- [Day01](https://scientific-petunia-d2d.notion.site/Day01-46ca10ebe7024a549073a6319c243fa2)
+- [Day02](https://scientific-petunia-d2d.notion.site/Day02-24f99ca7fd2d4e72a2f179c0bab72751)
+- [Day03](https://scientific-petunia-d2d.notion.site/Day03-502db1f1dabd4ee7819c33d2cba09b5c)
+
+
+</div>
+</details>

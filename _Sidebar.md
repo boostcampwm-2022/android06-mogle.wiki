@@ -1,5 +1,11 @@
 ![image](https://user-images.githubusercontent.com/80373033/207633341-6e6d8895-eed1-4594-8cd1-324bbacf71a2.png)
 
+## 🗣️ 데모
+- [🕶️ week2](https://scientific-petunia-d2d.notion.site/Week02-a991319d43db4189b5227bc1f554f946)
+- [🌐 week3](https://scientific-petunia-d2d.notion.site/Week03-cbeb877f2ab5421d939802e8ad5739c8)
+- [🗡️ week4](https://scientific-petunia-d2d.notion.site/Week04-5e6ae040bff74100996bce151973c891)
+- [❄️ week5](https://scientific-petunia-d2d.notion.site/Week05-a69eb940a375453c9848bd31972cb2a6)
+
 ## ⚠️ 이슈 공유
 - [Kotlin Serialization 빌드 오류](https://scientific-petunia-d2d.notion.site/Kotlin-Serialization-17617c60b8b048d5ab92dee1207db759)
 - [DB Test 코드 빌드/네이버 맵](https://scientific-petunia-d2d.notion.site/DB-Test-01de3fe57f4b42219c324abda063fbe3)

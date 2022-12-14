@@ -42,7 +42,7 @@
 - [↩️ week6](https://scientific-petunia-d2d.notion.site/abcf18500c7148a3b7087174fbd3bcee)
 
 
-## ⏰ 데일리 스크럼
+## ☀️ 데일리 스크럼
 
 <details>
 <summary>📂 week2</summary>

@@ -40,7 +40,6 @@
 </details>
 
 <details>
-
 <summary>week 5</summary>
 <div markdown="1">
 
@@ -52,8 +51,8 @@
 </div>
 </details>
 
-
-<summary>week 5</summary>
+<details>
+<summary>week 6</summary>
 <div markdown="1">
 
 - [Day01](https://scientific-petunia-d2d.notion.site/Day01-46ca10ebe7024a549073a6319c243fa2)

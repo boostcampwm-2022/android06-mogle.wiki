@@ -2,7 +2,7 @@
 
 ## 🗣️ 데모
 - [🕶️ week2](https://scientific-petunia-d2d.notion.site/Week02-a991319d43db4189b5227bc1f554f946)
-- [🌐 week3](https://scientific-petunia-d2d.notion.site/Week03-cbeb877f2ab5421d939802e8ad5739c8)
+- [🥑 week3](https://scientific-petunia-d2d.notion.site/Week03-cbeb877f2ab5421d939802e8ad5739c8)
 - [🗡️ week4](https://scientific-petunia-d2d.notion.site/Week04-5e6ae040bff74100996bce151973c891)
 - [❄️ week5](https://scientific-petunia-d2d.notion.site/Week05-a69eb940a375453c9848bd31972cb2a6)
 
